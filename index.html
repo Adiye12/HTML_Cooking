@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta name="author" content="Addisu Kebede">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles.css">
+    <title></title>
+    <link rel="icon" type="image/x-icon" href="Adi.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1> Hello Welcome to <span>Adiye</span> webiste</h1>
+    </header>
+    <hr>
+    <nav id="browser_link">
+        <a href="#home">Home</a>
+        <a href="contact.html" target="_blank">Contact</a>
+        <a href="about.html" target="_blank">about</a>
+    </nav>
+
+    <section>
+        <nav>
+            <ul>
+                <li><a href="https://www.bing.com/search?q=london%20&qs=n&form=QBRE&sp=-1&lq=0&pq=london%20&sc=12-7&sk=&cvid=2658B71E8517449393DC0C6E00985E14"
+                        target="_blank">LONDON</a></li>
+                <li><a href="https://www.bing.com/search?q=paris&qs=n&form=QBRE&sp=-1&lq=0&pq=par&sc=17-3&sk=&cvid=79A5D44104B948BFBACDA85FAA4BB57B"
+                        target="_blank">PARIS</a></li>
+                <li><a href="https://www.bing.com/search?q=tokyo&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=tokyo&sc=17-5&sk=&cvid=16CB53855350422CB2ACE368D6BB59F2"
+                        target="_blank">Tokyo</a></li>
+            </ul>
+        </nav>
+
+        <article>
+            <h2>London</h2>
+            <p>London is the capital city of England. It is the most populous city in the United Kingdom.
+            <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going
+                back to its founding by the Romans, who named it Londinium.</p>
+        </article>
+    </section>
+
+    <br>
+    <a href="mailto:adiyekebede12@gmail.com">Send an Email</a>
+    <br> <br>
+
+    <button onclick="document.location='https://www.w3schools.com'">HTML Tutorial</button>
+    <br> <br>
+    <div class="container">
+        <div style="background-color: lightyellow;">
+            <h2>London</h2>
+            <p>London is the capital city of England.</p>
+        </div>
+        <div style="background-color: pink;">
+            <h2>Oslo</h2>
+            <p>Oslo is the capital city of norway</p>
+        </div>
+        <div style="background-color: lightgreen;">
+            <h2>Rome</h2>
+            <p>Rome is the capital city of Italy.</p>
+        </div>
+    </div>
+
+    <aside>
+        <p>Everyone need to keep learning. The more you learn, the more you want to change the world.!</p>
+    </aside>
+
+    <br> <br>
+    <img src="Animation.gif" alt="A picture of Adi" style="width:130px;height:130px;">
+    <br>
+    <button onclick="alert('Look at me im the capitan now!')">Alert!</button>
+    <br> <br>
+    <button type="button" onclick="document.getElementById('demo').innerHTML=Date()">display date and time</button>
+    <p id="demo"></p>
+    <br>
+    <img id="myImage" src="pic_bulboff.gif" width="90" height="105" alt="bulp_pic">
+    <br>
+    <button onclick="light(1)">Light on</button>
+    <button onclick="light(0)">Light off</button>
+
+    <script>
+        function light(sw) {
+            var pic;
+            if (sw == 0) {
+                pic = "pic_bulboff.gif"
+            } else {
+                pic = "pic_bulbon.gif"
+            }
+            document.getElementById('myImage').src = pic;
+        } 
+    </script>
+    <br><br>
+    <fieldset>
+        <legend>REGISTRATION</legend>
+        <form action="/action_page.php" target="_blank" method="post" autocomplete="on">
+            <label for="fname">First name:</label>
+            <input type="text" id="fname" name="fname" required><br>
+            <label for="lname">Last name:</label>
+            <input type="text" id="lname" name="lname" required><br>
+            <label for="birthday">birthday:</label>
+            <input type="date" id="birthday" name="birthday"><br>
+            <label for="Email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            <label for="password">password:</label>
+            <input type="password" id="password" name="password" required><br><br>
+            <label>Choose your fav course</label><br>
+            <input type="radio" id="HTML" name="language" value="HTML">
+            <label for="HTML">HTML</label><br>
+            <input type="radio" id="CSS" name="language" value="CSS">
+            <label for="CSS">CSS</label><br>
+            <input type="radio" id="JavaScript" name="JavaScript" value="JavaScript">
+            <label for="JavaScript">JavaScript</label><br>
+            <input type="radio" id="radio" name="language" value="REACT">
+            <label for="REACT">REACT</label><br><br>
+            <label>Choose your future</label><br>
+            <input type="checkbox" id="checkbox" name="language" value="Frontend">
+            <label for="Frontend">Frontend</label>
+            <input type="checkbox" id="checkbox" name="language" value="backend">
+            <label for="backend">backend</label><br><bR>
+            <label for="cars">Choose a car</label>
+            <select id="cars" name="cars">
+                <option value="Audi">Audi</option>
+                <option value="Mercedes">Mercedes</option>
+                <option value="Bently" selected>Bently</option>
+            </select>
+            <br>
+            <label for="message"></label><br>
+            <textarea id="message" name="message" placeholder="Write your feedback.." rows="4" cols="20"></textarea>
+            <br>
+            <input type="submit" value="submit">
+            <input type="reset" value="reset">
+        </form>
+    </fieldset>
+    <br>
+    <canvas id="myCanvas" width="200" height="70" style="border:1px solid"></canvas>
+    <script>
+        var c = document.getElementById("myCanvas");
+        var draw = c.getContext("2d");
+        draw.moveTo(0, 0); // define the starting point of x,y (top-left corner)
+        draw.lineTo(200, 70); // define the ending point
+        draw.strokeStyle = "red"; // define the color of the line
+        draw.stroke(); // draw the line
+    </script>
+
+    <canvas id="Circle" width="140" height="70" style="border:1px solid ;"></canvas>
+
+    <script>
+        var b = document.getElementById("Circle"); // Finds the canvs element with id and assign to B
+        var draw = b.getContext("2d"); // define a 2d drawing context 
+        draw.beginPath(); // Start drawing 
+        draw.arc(70, 35, 25, 0, 2 * Math.PI); // define the line x, y radius , startAngle, endAngle
+        draw.strokeStyle = "blue";
+        draw.fillStyle = "yellow";
+        draw.fill(); // fill the inside 
+        draw.stroke(); // draw the ouline
+    </script>
+
+    <svg width="100" height="70">
+        <polygon points="40,10 30,70 50,38 10,58 80,80" style="fill:lime"></polygon>
+    </svg>
+    <br><br>
+
+    <div style="text-align: left;">
+        <video id="video1" width="250" height="110" controls>
+            <source src="" type="video/mp4"> Your browser doesn't support HTML video.
+        </video><br>
+        <button onclick="playPause()">Play/Pause</button>
+    </div>
+
+    <script>
+        var myVideo = document.getElementById("video1");
+
+        function playPause() {
+            if (myVideo.paused)
+                myVideo.play();
+            else myVideo.pause();
+        }
+    </script>
+
+    <iframe id="6U0H20kW_B8" width="300" height="150" src="https://www.youtube.com/embed/6U0H20kW_B8">
+    </iframe><br>
+
+    <!--WEB API - GEOLOCATION-->
+
+    <button onclick="getlocation()">try it</button>
+    <p id="demo"></p>
+
+    <script>
+        const x = document.getElementById("demo");
+
+        function getlocation() {
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(success, error);
+            } else {
+                x.innerHTML = "Geolocation is not supported by this browser.";
+            }
+        }
+
+        function success(position) {
+            x.innerHTML = "Latitude: " + position.coords.latitude + "<br>Longitude: " + position.coords.longitude;
+        }
+
+        function error() {
+            alert("Sorry, no position available.")
+        }
+    </script>
+
+    <!-- DRAG AND DROP -->
+
+    <H3 style="color: black;">DRAG AND DROP API</H3>
+    <div id="div1" ondrop="dropHandler(event)" ondragover="dragoverHandler(event)">
+    </div><br>
+    <img id="img1" src="Adi.png" draggable="true" ondragstart="dragstartHandler(event)" width="70" height="70">
+    <div id="div2" ondrop="dropHandler(event)" ondragover="dragoverHandler(event)">
+
+        <script>
+            function dragstartHandler(ev) {
+                ev.dataTransfer.setData("Text", ev.target.id);
+            }
+
+            function dragoverHandler(ev) {
+                ev.preventDefault();
+            }
+
+            function dropHandler(ev) {
+                ev.preventDefault()
+                const data = ev.dataTransfer.getData("text");
+                ev.target.appendChild(document.getElementById(data));
+            }
+        </script>
+
+        <img id="anpol" src="pic_bulboff.gif" width="30px" height="40px"><br>
+
+        <button onclick="document.getElementById('anpol').src='pic_bulbon.gif'">Turn on </button>
+
+        <button onclick="document.getElementById('anpol').src='pic_bulboff.gif'">Turn off</button>
+        <br>
+
+        <p id="try"></p>
+
+        <script>
+            let age = 16;
+            let textt;
+            if (age <= 15) {
+                textt = "you are kid bro!";
+            } else if (age >= 16) {
+                textt = "no no , calma";
+            } else {
+                textt = "you can't drive!";
+            }
+            document.getElementById("try").innerHTML = text;
+        </script>
+
+        <p id="numr"></p>
+
+        <script>
+            let i = 0;
+            let text = "";
+
+            while (i < 10) {
+                text += "the number is" + i + "<br>";
+            }
+        </script>
+
+
+        <!-- FUNCTION TO ADD TWO NUMBERS -->
+
+        <p id="axe"></p>
+        <button onclick="convert()"> Convert to celsius</button>
+
+        <script>
+            const multiply = function (a, b) { // function expression
+                return a * b;
+            };
+            let result = multiply(5, 5);
+
+            document.getElementById("axe").innerHTML = result;
+        </script>
+
+
+
+        <p id="arrow"></p>
+        <script>
+            const arroww = (a, b) => a * b; // function arrow
+            document.getElementById("arrow").innerHTML = arroww(6, 6);
+        </script>
+
+        <p id="timeout"></p>
+        <script>
+            setTimeout(ade, 4000); // define a timeout 
+
+            function ade() {
+                myDisplayer("Hello"); // define another function with argument
+            }
+
+            function myDisplayer(text) {
+                document.getElementById("timeout").innerHTML += text;
+            }
+        </script>
+
+        <!-- show timers -->
+
+        <p id="dema"></p>
+        <script>
+            setInterval(showTime, 1000); // define time interval
+
+            function showTime() {
+                const date = new Date(); // creating date as an object
+                myDisplayerr(date.toLocaleTimeString()); // convert the time into readable format
+            }
+
+            function myDisplayerr(text) {
+                document.getElementById("dema").innerHTML = text;
+            }
+        </script>
+
+        <!--JavaScript OBJECT-->
+        <p id="d"></p>
+        <script>
+            const car = {
+                firstName: "adiye",
+                lastName: "Kebye",
+                model: "mercedes",
+                lifeStyle: function () {
+                    return this.firstName + " " + this.lastName + " with his " + this.model;
+                }
+            }
+            //display data from the object
+            document.getElementById("d").innerHTML = car.lifeStyle()
+        </script>
+
+        <p id="hey"></p>
+        <script>
+            const bankAccount = {
+                owner: "addisu",
+                balance: 10000,
+
+                deposit: function (amount) {
+                    return this.balance += amount;
+                },
+
+                checkBalance: function () {
+                    return this.owner + " has a balance of " + this.balance;
+                }
+            };
+            //deposit 2000
+            bankAccount.deposit(2000);
+
+            document.getElementById("hey").innerHTML = bankAccount.checkBalance();
+        </script>
+
+
+
+
+        <footer>
+            <p>&copy 2026 Adiye Website</p>
+        </footer>
+
+</body>
+
+</html>
