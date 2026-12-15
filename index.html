@@ -332,8 +332,10 @@
             document.getElementById("d").innerHTML = car.lifeStyle()
         </script>
 
+        
+
         <p id="hey"></p>
-        <script>
+        <script>                                
             const bankAccount = {
                 owner: "addisu",
                 balance: 10000,
@@ -344,14 +346,24 @@
 
                 checkBalance: function () {
                     return this.owner + " has a balance of " + this.balance;
+                },
+            
+                withdrawal: function (amount) {
+                    if (this.balance < amount) {
+                        return "Inssufficient balance";
+                    } else {
+                         this.balance -= amount;
+                         return this.balance;
+                    }
                 }
             };
-            //deposit 2000
-            bankAccount.deposit(2000);
+
+            bankAccount.deposit(2000);  //deposit 2000
+            bankAccount.withdrawal(500); //Withdrawal 500
 
             document.getElementById("hey").innerHTML = bankAccount.checkBalance();
         </script>
-<!-- Learning Git and GitHub -->
+
 
 
 
