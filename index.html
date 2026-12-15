@@ -336,7 +336,7 @@
 
         <p id="hey"></p>
         <script>                                
-            const bankAccount = {
+            const account1 = {
                 owner: "addisu",
                 balance: 10000,
 
@@ -350,18 +350,38 @@
             
                 withdrawal: function (amount) {
                     if (this.balance < amount) {
-                        return "Inssufficient balance";
+                        return "Insufficient balance";
                     } else {
                          this.balance -= amount;
                          return this.balance;
                     }
+                },
+
+                transfer: function (account2, amount) {
+                    if (this.balance < amount) {
+                        return "Insufficient balance, pls reduce the amount";
+                    } else {
+                        this.balance-= amount;
+                        account2.balance += amount ;
+                        return "Transfer successfull";
+                    }
                 }
             };
 
-            bankAccount.deposit(2000);  //deposit 2000
-            bankAccount.withdrawal(500); //Withdrawal 500
+            const account2 = {
+                owner: "adex",
+                balance: 500,
 
-            document.getElementById("hey").innerHTML = bankAccount.checkBalance();
+                checkBalance: function() {
+                    return this.owner + " has a balance of " + this.balance;
+                }
+            };
+
+            account1.deposit(2000);  //deposit 2000
+            account1.withdrawal(500); //Withdrawal 500
+            account1.transfer(account2,50); //transfer 50
+
+            document.getElementById("hey").innerHTML = account1.checkBalance() + "<br>" + account2.checkBalance();
         </script>
 
 
